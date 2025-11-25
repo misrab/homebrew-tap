@@ -5,21 +5,21 @@
 class Clai < Formula
   desc "CLI AI assistant tool"
   homepage "https://github.com/misrab/clai"
-  version "0.0.5"
+  version "0.0.6"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/misrab/clai/releases/download/v0.0.5/clai_0.0.5_darwin_amd64.tar.gz"
-      sha256 "45071264fb47c5ff59060176eed729388c94b6787a70c5baa7a371f2c6c41962"
+      url "https://github.com/misrab/clai/releases/download/v0.0.6/clai_0.0.6_darwin_amd64.tar.gz"
+      sha256 "f8d7b77d288873a836f39694f234c3cb1887033a63ebdb03d3a6f15de980b1ab"
 
       def install
         bin.install "clai"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/misrab/clai/releases/download/v0.0.5/clai_0.0.5_darwin_arm64.tar.gz"
-      sha256 "9920a266a0923ed1f2e1a8330a5eb770e3519bbc352dd13a9247affbca6257d1"
+      url "https://github.com/misrab/clai/releases/download/v0.0.6/clai_0.0.6_darwin_arm64.tar.gz"
+      sha256 "ea5dea3fbbd1b6616a50ac4fa670b73872d0a274a9729c1f327defae827d0087"
 
       def install
         bin.install "clai"
@@ -29,15 +29,15 @@ class Clai < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/misrab/clai/releases/download/v0.0.5/clai_0.0.5_linux_amd64.tar.gz"
-      sha256 "b1f6c2e4ca0704dded1ce0c9aafe4574738b65b4d799371d454b7a06d96d9e31"
+      url "https://github.com/misrab/clai/releases/download/v0.0.6/clai_0.0.6_linux_amd64.tar.gz"
+      sha256 "fef0729ffb91b0f60b8a6b19f2dc8bd7bd9e15180dac2d9813d26dc2be3e7842"
       def install
         bin.install "clai"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/misrab/clai/releases/download/v0.0.5/clai_0.0.5_linux_arm64.tar.gz"
-      sha256 "613f725bc4c55d7ee39f889df0ed76df80b87809cbdd397fbe62602af1187e71"
+      url "https://github.com/misrab/clai/releases/download/v0.0.6/clai_0.0.6_linux_arm64.tar.gz"
+      sha256 "41d78fb6da469cffefa9f47072af1f7d6f03730749198739fb55fa89cf78ec56"
       def install
         bin.install "clai"
       end
